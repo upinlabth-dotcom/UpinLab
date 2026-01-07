@@ -1,0 +1,36 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir:*)",
+      "Bash(npm run build:*)",
+      "Bash(claude mcp:*)",
+      "mcp__supabase__execute_sql",
+      "mcp__supabase__apply_migration",
+      "mcp__supabase__get_project_url",
+      "mcp__supabase__get_publishable_keys",
+      "WebFetch(domain:aiunlock.co)",
+      "Bash(npx shadcn@latest add:*)",
+      "mcp__supabase__get_logs",
+      "mcp__supabase__search_docs",
+      "Bash(tasklist:*)",
+      "Bash(findstr:*)",
+      "Bash(npm run dev:*)",
+      "mcp__supabase__list_tables",
+      "mcp__supabase__list_migrations",
+      "Bash(dir:*)",
+      "Bash(ls:*)",
+      "mcp__supabase__deploy_edge_function",
+      "Bash(timeout 10 npm run dev:*)",
+      "Bash(npx tsc:*)",
+      "Bash(timeout /t 8 /nobreak)",
+      "Bash(npm install:*)",
+      "Bash(Get-Content \"C:\\\\Users\\\\AMD\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\C--Users-AMD-Documents-Upin-Lab\\\\tasks\\\\b7d5ac0.output\" -Tail 100)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)"
+    ]
+  },
+  "enableAllProjectMcpServers": true,
+  "enabledMcpjsonServers": [
+    "supabase"
+  ]
+}
